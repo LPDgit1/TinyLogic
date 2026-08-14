@@ -2,38 +2,26 @@
 
 **A local computational laboratory for finite and non-classical logics**
 
-TinyLogic is an open-source desktop application for exploring propositional semantics computationally.
+By **Luca Pezzullo**.
 
-It is designed especially for experimenting with **finite many-valued and non-classical logics**, but also supports classical Boolean and fuzzy semantics.
+TinyLogic is an open-source computational laboratory for exploring propositional semantics, with a particular focus on **finite many-valued and non-classical logics**. It also supports classical Boolean and fuzzy semantics.
 
 Rather than treating a logic only as a fixed collection of truth tables, TinyLogic makes the semantics itself an object of exploration: truth tables can be inspected, modified, compared, perturbed, searched, and analyzed as part of a structured semantic landscape.
 
 > **What happens if you change one cell of a logic?**
 > TinyLogic lets you explore the answer computationally.
 
----
-
 ## Try TinyLogic
 
-### Windows desktop application
+**Explore it online**
+https://tinylogic-online.lucapezzullo.chatgpt.site/
 
-The current **TinyLogic 1.0 Release Candidate** is available from the GitHub **Releases** page.
+**Download the Windows desktop application**
+https://github.com/LPDgit1/TinyLogic/releases
 
-The Windows installer provides the full local desktop application.
+The online version is the quickest way to inspect the interface and try TinyLogic in a browser. The desktop application is the reference local version for the complete research workflow and runs without cloud services or remote APIs during normal use.
 
-TinyLogic runs locally and does not require cloud services or remote APIs for its normal computational workflows.
-
-> **Note:** the current Windows installer is not code-signed, so Windows may display a SmartScreen or unknown-publisher warning during installation.
-
-### Explore TinyLogic online
-
-A web version of TinyLogic can also be viewed and explored here:
-
-**https://tinylogic-online.lucapezzullo.chatgpt.site/**
-
-The online version is useful for quickly seeing the interface and exploring TinyLogic without first installing the Windows application.
-
-The desktop application remains the reference local version for the complete research workflow.
+> **Windows note:** the current installer is not code-signed, so Windows may display a SmartScreen or unknown-publisher warning.
 
 ---
 
@@ -43,18 +31,23 @@ Many logic tools begin with formulas and ask:
 
 > What does this formula evaluate to?
 
-TinyLogic also asks questions such as:
+TinyLogic also asks:
 
-* What happens when the semantics itself is locally modified?
+* What happens when the **semantics itself** is locally modified?
 * Which truth-table cells are critical for a logical property?
-* What is the nearest semantic modification that repairs a failed property?
+* What is the nearest semantic change that repairs a failed property?
 * How many elementary mutations separate two finite logics?
-* Does a truth-function induce a genuine partial order?
+* Can a shortest semantic repair path be certified?
+* Does a truth function induce a genuine partial order?
 * Can that order be certified before drawing its Hasse diagram?
-* What conceptual structure emerges from a finite observed population of related logics?
-* Can the complete computational experiment be saved and reproduced later?
+* What structure emerges from a finite observed population of related logics?
+* Can the computational experiment be saved and reproduced later?
 
 TinyLogic is therefore intended not only as a calculator, but as a small **experimental laboratory for logical semantics**.
+
+Its core design idea is:
+
+> **Formula compiled once; semantics swapped.**
 
 ---
 
@@ -62,7 +55,7 @@ TinyLogic is therefore intended not only as a calculator, but as a small **exper
 
 ## Workbench and truth tables
 
-Write propositional formulas using the basic operators:
+TinyLogic parses propositional formulas using the primitive operators:
 
 * NOT
 * AND
@@ -70,104 +63,92 @@ Write propositional formulas using the basic operators:
 * IMPLIES
 * IFF
 
-and derived operators such as NAND, NOR, XOR and XNOR.
+plus visible derived macros such as NAND, NOR, XOR and XNOR.
 
-Evaluate formulas under:
+It supports ASCII, Unicode and the documented LaTeX-style aliases for the core syntax.
+
+The same compiled formula can be evaluated under:
 
 * classical Boolean semantics;
 * finite many-valued semantics;
 * fuzzy semantics.
 
-TinyLogic can compute:
+TinyLogic provides truth tables, validity, raw-value semantic equivalence, deterministic counterexamples and witnesses, and evaluation traces.
 
-* valuations;
-* truth tables;
-* validity;
-* semantic equivalence;
-* counterexamples and witnesses.
+A useful distinction is explicit throughout the application:
 
-A formula is compiled independently of the semantics used to evaluate it:
+* **validity** means designated on every valuation;
+* **equivalence** means the same raw truth value on every valuation.
 
-> **Formula compiled once; semantics swapped.**
-
----
+Designation is separate from raw truth-value identity.
 
 ## Finite non-classical logics
 
-TinyLogic includes finite-logical systems such as:
+Built-in finite systems include:
 
-* Classical logic
-* K3
-* LP
-* L3
+* Classical logic;
+* Strong Kleene **K3**;
+* Priest's **LP**;
+* Łukasiewicz **L3**.
 
-and supports user-defined finite logics through the **Matrix Editor**.
+The **Matrix Editor** also supports user-defined finite logics with explicit truth values, designation, constants and primitive connective tables.
 
-Truth values, designated values, constants and connective matrices remain explicitly separated.
-
-This distinction is important: two logics may share the same raw truth-function structure while differing in which values are designated.
-
----
+See [MATRIX_EDITOR.md](MATRIX_EDITOR.md).
 
 ## Logic Lab
 
-Logic Lab analyzes algebraic and semantic properties of finite logical systems.
+Logic Lab analyzes algebraic and semantic properties of finite logical systems, including properties such as commutativity, associativity, idempotence, absorption, De Morgan laws and selected classical principles.
 
-It can examine properties such as:
+When a property fails, TinyLogic attempts to provide a concrete witness rather than only returning a Boolean result.
 
-* commutativity;
-* associativity;
-* idempotence;
-* absorption;
-* De Morgan laws;
-* classical principles;
-* related semantic properties.
+Logic Lab also provides formula inspection, evaluation traces, Logic Diff, exact small-domain isomorphism and bounded separator search.
 
-When a property fails, TinyLogic attempts to provide a concrete witness rather than merely reporting a Boolean result.
-
----
+See [LABORATORY.md](LABORATORY.md).
 
 ## Synthesis
 
-TinyLogic can search for finite truth functions satisfying selected constraints.
+TinyLogic can perform bounded searches for finite truth functions satisfying selected constraints. Candidate operations are subsequently checked by the semantic engine.
 
-Candidate operations are subsequently checked by the semantic engine rather than being accepted purely because they were generated by the search procedure.
+See [SYNTHESIS.md](SYNTHESIS.md).
+
+## Fuzzy semantics
+
+TinyLogic has a separate checked `f64` backend over `[0,1]` with four explicit families:
+
+* Zadeh / Kleene-Dienes;
+* Łukasiewicz weak;
+* Łukasiewicz strong;
+* Gödel.
+
+It supports scalar and bounded batch evaluation, traces, curves, heatmaps and sampled one- and two-dimensional exploration.
+
+> Fuzzy grids are finite numerical samples: they are exploration, not proofs of universal properties over the continuum.
+
+See [FUZZY.md](FUZZY.md).
 
 ---
 
 # Logic Landscape
 
-Logic Landscape treats a finite logic as a point inside a space of nearby semantic systems.
+**Logic Landscape 0.6** is a separate research layer built on TinyLogic's finite semantic engine.
 
-An **elementary mutation** can alter a single connective-table cell or, where allowed, a designation choice.
-
-Canonicalization up to exact finite-logic isomorphism is used to avoid treating merely renamed truth values as genuinely different logical systems.
-
----
+It treats a finite logic as a point inside a space of nearby semantic systems. Elementary mutations can modify a connective-table cell or, where allowed, a designation choice. Exact canonicalization up to finite-logic isomorphism prevents mere renamings of truth values from being counted as genuinely different systems.
 
 ## 1. Sensitivity
 
 Explore the complete radius-one neighborhood of a finite logic.
 
-TinyLogic can distinguish:
+TinyLogic distinguishes:
 
 * property preservation;
 * property breaking;
 * property repair;
-* persistence of failure.
-
-This supports views such as:
-
-* Impact Map;
-* Fragility Map;
-* Repair Map;
+* persistence of failure;
 * designation sensitivity.
 
-A radius-one analysis asks a simple but potentially useful question:
+This supports the **Impact Map**, **Fragility Map** and **Repair Map**.
 
 > Which local changes to this semantics matter?
-
----
 
 ## 2. Paths and minimal semantic repair
 
@@ -175,159 +156,103 @@ TinyLogic can perform bounded deterministic breadth-first search over canonical 
 
 It can search for:
 
-* all canonical classes within a selected radius;
-* the nearest mutation that breaks a property;
-* the nearest mutation that repairs a property;
-* the nearest logic satisfying a selected target;
-* repairs that preserve selected existing properties.
+* canonical classes within a completed radius;
+* the nearest break of a property;
+* the nearest repair of a property;
+* repairs preserving selected existing properties;
+* the nearest target logic up to exact finite-logic isomorphism.
 
-When the search conditions permit it, TinyLogic reports a **certified shortest mutation path**.
+For mutation model $M$, the Landscape distance $d_M(A,B)$ is the minimum number of permitted elementary semantic mutations needed to move from canonical logic $A$ to canonical logic $B$.
 
-For a mutation model (M),
+When the BFS completeness conditions justify the claim, TinyLogic reports a **certified shortest mutation path**.
 
-[
-d_M(A,B)
-]
+> **Shortest means shortest under the selected mutation model.**
 
-is the minimum number of allowed elementary semantic mutations needed to move from canonical logic (A) to canonical logic (B).
-
-Shortest therefore always means:
-
-> **shortest under the selected mutation model.**
-
-TinyLogic also distinguishes between a radius that has been completely explored and a radius that has only been partially reached.
-
----
+The interface also distinguishes a completely explored radius from one that has only been partially reached.
 
 ## 3. Certified orders and Hasse diagrams
 
-TinyLogic can examine whether the finite operations AND and OR induce genuine algebraic orders.
+TinyLogic can test whether AND and OR induce genuine algebraic orders.
 
 For a candidate meet operation:
 
-[
-a \leq b
-\quad\Longleftrightarrow\quad
-a \land b = a
-]
+$$
+a \leq b \quad\Longleftrightarrow\quad a \land b = a
+$$
 
 and for a candidate join operation:
 
-[
-a \leq b
-\quad\Longleftrightarrow\quad
-a \lor b = b.
-]
+$$
+a \leq b \quad\Longleftrightarrow\quad a \lor b = b.
+$$
 
-Before displaying a Hasse diagram, TinyLogic checks the relevant algebraic conditions and independently verifies that the derived relation is:
+Before displaying a Hasse diagram, TinyLogic verifies the relevant algebraic conditions and independently checks reflexivity, antisymmetry and transitivity. For compatible AND/OR operations it can also certify a lattice structure.
 
-* reflexive;
-* antisymmetric;
-* transitive.
-
-For compatible AND/OR operations it can also certify a lattice structure.
-
-> TinyLogic does **not** draw an order-like diagram first and interpret it afterwards.
-> The order is certified first; the Hasse diagram is derived second.
-
----
+> **The order is certified first; the Hasse diagram is derived second.**
 
 ## 4. Formal Concept Analysis
 
-TinyLogic can construct a bounded formal context from:
+TinyLogic can build a bounded formal context
 
-* a finite set of **observed canonical logics**;
-* a selected set of semantic properties.
+$$
+K=(G,M,I)
+$$
 
-For a formal context
+from a finite set of **observed canonical logics** and a selected set of versioned semantic properties.
 
-[
-K=(G,M,I),
-]
+It can compute:
 
-the objects (G) are observed logics, the attributes (M) are selected properties, and
-
-[
-gIm
-]
-
-means that logic (g) has property (m).
-
-TinyLogic can then compute:
-
+* the formal-context matrix;
 * formal concepts;
-* extents;
-* intents;
+* extents and intents;
 * the concept order;
 * cover relations;
-* the resulting concept lattice.
+* a concept-lattice Hasse view when the complete result remains readable.
 
-A crucial interpretive qualification is:
+> **The resulting concept lattice describes the selected observed context under the selected properties. It is not a universal lattice of all logics.**
 
-> **This is the concept lattice of the selected observed logics under the selected properties — not a universal lattice of all logics.**
+See [LANDSCAPE.md](LANDSCAPE.md) for the mathematical model, bounds and verification boundary.
 
 ---
 
 # Reproducible research records
 
-TinyLogic analyses can be saved as local:
+TinyLogic analyses can be saved as local `.tinylogic-research` files.
 
-```text
-.tinylogic-research
-```
-
-files.
-
-A research record distinguishes between:
+A research record separates:
 
 * the **recipe** — what must be computed;
-* the **recorded evidence** — what the original computation produced.
+* the **recorded evidence** — what the original execution produced.
 
-A compatible record can later be reopened and replayed.
+Compatible records can later be reopened and replayed through the same computational engines.
 
-TinyLogic distinguishes among:
+TinyLogic distinguishes:
 
-* **Reproduced** — replay under matching semantic versions gives the recorded result;
-* **Different** — replay completes but the evidence differs;
-* **Exact replay unavailable** — relevant semantic versions differ;
-* **Re-analysis under current version** — the original recipe is deliberately run using the current semantics.
+* **Reproduced** — compatible replay gives the recorded semantic evidence;
+* **Different** — replay completes but relevant evidence differs;
+* **Exact replay unavailable** — required semantic/profile versions are incompatible;
+* **Re-analysis under current version** — the original recipe is deliberately executed using the current implementation.
 
-This distinction is intended to make computational results easier to inspect, reproduce and communicate.
+> **Re-analysis under different semantic versions is not the same as exact reproduction.**
+
+Research records are local bounded data files and contain no executable content.
 
 ---
 
 # Reproducible examples
 
-The source/complete release package includes curated examples under:
+The source / complete release package contains four curated examples under [**examples/research/**](examples/research/README.md).
 
-```text
-examples/research/
-```
+Each includes a TinyLogic-generated `.tinylogic-research` record and a human-readable Markdown report.
 
-Each example contains:
+The examples illustrate:
 
-* a `.tinylogic-research` record;
-* a human-readable Markdown report.
+1. **Designation vs. algebra** — K3 and LP;
+2. **Minimal semantic repair** — repairing a failed principle through a certified shortest mutation;
+3. **Certified order / Hasse structure** — certification before visualization;
+4. **Observed logics / concept lattice** — FCA over an explicit finite observed context.
 
-The current examples illustrate topics including:
-
-### Designation vs algebra
-
-K3 and LP demonstrate how designation can differ even when relevant raw algebraic truth-function structure is shared.
-
-### Minimal semantic repair
-
-A failed principle such as Excluded Middle can be repaired through a certified minimal semantic mutation.
-
-### Certified order and Hasse structure
-
-A finite logical system is analyzed algebraically before its induced partial order and Hasse diagram are displayed.
-
-### Observed logics and concept lattices
-
-A small observed semantic landscape is converted into a formal context and analyzed through Formal Concept Analysis.
-
-These records can be opened and replayed directly in TinyLogic.
+The committed records are intended both as demonstrations and as reproducible starting points for further experiments.
 
 ---
 
@@ -337,118 +262,176 @@ TinyLogic is primarily a:
 
 > **computational laboratory for propositional semantics.**
 
-It is not intended to be a replacement for:
+It is not intended to replace:
 
 * Prolog;
 * a general SAT/SMT solver;
+* an automated theorem prover;
 * a proof assistant;
-* an automated theorem prover.
+* a general symbolic-mathematics system.
 
-Its emphasis is instead on:
-
-* explicit semantics;
-* exhaustive finite evaluation;
-* small interpretable searches;
-* structural analysis;
-* reproducible computational experiments.
+Its emphasis is instead on explicit semantics, exhaustive finite evaluation where feasible, deterministic witnesses, bounded interpretable search, structural analysis and reproducible computational experiments.
 
 ---
 
-# Research-oriented design
+# Design principles
 
-TinyLogic follows a few deliberate principles:
-
-**Small semantic kernel**
-Logical evaluation remains separate from the graphical interface.
-
-**Explicit semantics**
-Truth values, designation and connective matrices are represented directly.
-
-**Exhaustive verification where feasible**
-Finite domains are deliberately small enough to permit exact computation.
-
-**Canonicalization**
-Finite logics can be compared up to exact truth-value isomorphism.
-
-**Bounded search**
-Landscape exploration has explicit computational limits and reports incomplete search honestly.
-
-**Certification before visualization**
-Order and lattice diagrams are produced only after the required structures have been checked.
-
-**Reproducibility**
-Research records preserve both the computational recipe and its recorded result.
-
-**Local first**
-Normal computation takes place locally.
+* **Small semantic kernel.** The dependency-free Rust core remains the semantic authority.
+* **Semantics-neutral compilation.** The parser, AST, compiler and `CompiledFormula` do not contain a chosen semantics.
+* **Explicit semantics.** Truth values, designation, constants and connective matrices are represented directly.
+* **Exhaustive verification where feasible.** Finite domains are deliberately bounded.
+* **Canonicalization.** Small finite logics can be compared up to exact truth-value isomorphism.
+* **Bounded search.** Landscape exploration has explicit resource limits and completion status.
+* **Certification before visualization.** Order and lattice diagrams require prior certification.
+* **Reproducibility.** Research records preserve recipe and evidence separately.
+* **Local first.** Normal computation does not depend on telemetry, cloud databases or runtime APIs.
 
 ---
 
-# Technology
+# Desktop application
 
-TinyLogic is built with:
+The desktop application uses:
 
-* **Rust** for the semantic and computational engines;
-* **Tauri 2** for the desktop application;
-* **TypeScript / Svelte / Vite** for the interface.
+* **Rust**;
+* **Tauri 2**;
+* **TypeScript**;
+* **Svelte 5 / Vite**.
 
-The semantic core is independent from the desktop GUI.
+Its main areas are:
 
-Logic Landscape is implemented as a separate research layer depending on TinyLogic rather than the reverse.
+* **EXPLORE:** Workbench, Truth Table, Structure;
+* **ANALYZE:** Compare, Logic Lab;
+* **BUILD:** Matrix Editor, Synthesis;
+* **FUZZY:** Fuzzy Lab;
+* **LANDSCAPE:** Sensitivity, Paths, Order, Concepts.
+
+It also provides an optional Tutorial, contextual Help, versioned `.tinylogic` workspaces, portable `.tinylogic-logic` files, Markdown/CSV export and `.tinylogic-research` records.
+
+See [DESKTOP.md](DESKTOP.md), [WORKSPACE_FORMAT.md](WORKSPACE_FORMAT.md) and [EXPORT.md](EXPORT.md).
+
+---
+
+# Build locally
+
+## Core library and CLI
+
+Install a stable Rust toolchain and run from the repository root:
+
+```text
+cargo test
+cargo build --release
+```
+
+On Windows the resulting executable is:
+
+```text
+target\release\tinylogic.exe
+```
+
+The TinyLogic core has no third-party crate dependencies and performs no network, cloud, telemetry or database access.
+
+## Desktop application
+
+The current desktop build requires:
+
+* Rust 1.88 or newer;
+* Node.js 24 or newer;
+* pnpm 11.7.0;
+* Windows WebView2 / Tauri build prerequisites.
+
+From `desktop/`:
+
+```text
+pnpm install --frozen-lockfile
+pnpm check
+pnpm test
+pnpm tauri dev
+pnpm tauri build
+```
+
+The first dependency installation normally requires registry access unless the Cargo and pnpm caches are already populated. Runtime use itself remains local.
+
+See [DESKTOP.md](DESKTOP.md) for detailed build information.
+
+---
+
+# Computational bounds and interpretation
+
+TinyLogic deliberately uses explicit computational limits rather than presenting bounded computation as universal proof.
+
+This applies, among other things, to:
+
+* exhaustive validity/equivalence queries;
+* truth-table pages;
+* finite synthesis;
+* fuzzy sampling;
+* Landscape multi-radius searches;
+* FCA contexts and concept counts;
+* research-record file sizes.
+
+These bounds are part of the scientific interpretation of a result, not merely implementation details.
+
+For exact limits, see [DESKTOP.md](DESKTOP.md), [SYNTHESIS.md](SYNTHESIS.md), [FUZZY.md](FUZZY.md) and [LANDSCAPE.md](LANDSCAPE.md).
+
+---
+
+# Documentation
+
+* [ARCHITECTURE.md](ARCHITECTURE.md) — implementation and dependency boundaries;
+* [BENCHMARKS.md](BENCHMARKS.md) — reproducible performance measurements;
+* [DESKTOP.md](DESKTOP.md) — desktop architecture, build and security details;
+* [EXPORT.md](EXPORT.md) — save/export formats and bounds;
+* [FUZZY.md](FUZZY.md) — fuzzy families and sampling limits;
+* [LABORATORY.md](LABORATORY.md) — Logic Lab definitions;
+* [LANDSCAPE.md](LANDSCAPE.md) — Logic Landscape model and workflows;
+* [MATRIX_EDITOR.md](MATRIX_EDITOR.md) — custom finite-logic editing;
+* [SYNTHESIS.md](SYNTHESIS.md) — bounded synthesis;
+* [WORKSPACE_FORMAT.md](WORKSPACE_FORMAT.md) — persistence format;
+* [CHANGELOG.md](CHANGELOG.md) — version history;
+* [ROADMAP.md](ROADMAP.md) — project roadmap;
+* [RELEASE_CANDIDATE_REPORT.md](RELEASE_CANDIDATE_REPORT.md) — RC verification evidence.
+
+Historical development reports are retained separately under `docs/development-history/` in the public repository.
 
 ---
 
 # Current status
 
 **TinyLogic 1.0 — Release Candidate**
-
 **Logic Landscape 0.6**
 
-The current Release Candidate has undergone extensive automated regression testing and focused manual desktop verification.
+The current Release Candidate has undergone extensive automated regression testing and focused native desktop verification.
 
-External testing is now especially welcome.
-
-Useful feedback includes:
+External testing is welcome, especially:
 
 * mathematical counterexamples;
 * unexpected semantic behavior;
 * incorrect certifications;
 * reproducibility failures;
 * UI/UX problems;
-* interesting finite logics or research questions to test;
-* suggestions from users working in many-valued, paraconsistent, fuzzy, algebraic or computational logic.
+* interesting finite logics to test;
+* research questions that expose useful limitations.
 
-Please use GitHub Issues for reproducible problems and suggestions.
-
----
-
-# Download
-
-For Windows, download the current installer from:
-
-**GitHub → Releases → TinyLogic 1.0 Release Candidate**
-
-The repository also provides the complete source code.
+Please use **GitHub Issues** for reproducible bugs and suggestions.
 
 ---
 
-# Online version
+# Quick links
 
-TinyLogic can also be explored online at:
+**Try online**
+https://tinylogic-online.lucapezzullo.chatgpt.site/
 
-**https://tinylogic-online.lucapezzullo.chatgpt.site/**
+**Windows releases**
+https://github.com/LPDgit1/TinyLogic/releases
 
-This provides a convenient way to inspect and try TinyLogic directly in the browser before installing the desktop application.
+**Source repository**
+https://github.com/LPDgit1/TinyLogic
 
 ---
 
 # Citation
 
-Citation metadata is provided in:
-
-```text
-CITATION.cff
-```
+Citation metadata is provided in [CITATION.cff](CITATION.cff).
 
 If TinyLogic is useful in research, teaching or published work, citation is appreciated.
 
@@ -456,34 +439,20 @@ If TinyLogic is useful in research, teaching or published work, citation is appr
 
 # License
 
-TinyLogic is distributed under the licenses included in this repository.
+TinyLogic is available under either the **MIT License** or **Apache License 2.0**, at your option.
 
-See:
-
-```text
-LICENSE-MIT
-LICENSE-APACHE
-```
-
-for the applicable terms.
+See [LICENSE-MIT](LICENSE-MIT) and [LICENSE-APACHE](LICENSE-APACHE).
 
 ---
 
 # Disclaimer
 
-TinyLogic is provided as-is, without warranties as to accuracy, reliability, completeness, or fitness for any particular purpose.
+TinyLogic is provided as-is, without warranties as to accuracy, reliability, completeness or fitness for any particular purpose. The author accepts no responsibility for decisions, results, losses or damages arising from the use of the software or its computations, to the extent permitted by applicable law.
 
-Computational results should be independently checked when they are used for research or other consequential purposes.
+Results from bounded searches, sampled fuzzy grids and finite property corpora are computational evidence within their stated scope and bounds, not automatically universal mathematical proofs.
 
 ---
 
-## TinyLogic
+**TinyLogic — A local computational laboratory for finite and non-classical logics**
 
-**A local computational laboratory for finite and non-classical logics**
-
-Desktop application · source code · reproducible research records · online demonstration
-
-**Author: Luca Pezzullo @ 2026**
-
-**Online:**
-https://tinylogic-online.lucapezzullo.chatgpt.site/
+Desktop application · open source · reproducible research records · online exploration
