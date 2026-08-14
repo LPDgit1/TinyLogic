@@ -1,0 +1,13 @@
+TinyLogic Phase 6 focused fuzzy benchmarks
+version=0.1.0
+release=true
+samples=11
+
+workload                                    units   call batch  median ns/unit     min ns/unit     max ns/unit
+fuzzy/scalar_allocating                         1        65536              61              57              73
+fuzzy/scalar_reused_scratch                     1        65536              25              24              31
+fuzzy/contiguous_batch_10k                  10000           64              24              23              25
+fuzzy/default_1d_201                          201         4096              21              21              22
+fuzzy/default_2d_101x101                    10201           64              22              21              30
+
+EXIT_CODE=0

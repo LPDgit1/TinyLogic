@@ -1,0 +1,38 @@
+TinyLogic Phase 3 benchmark snapshot: BEFORE
+Captured: 2026-08-08 Europe/Rome
+Source state: Phase 2.1 plus mandatory Phase 3 preflight corrections; no bit-parallel backend exists
+TinyLogic version: 0.1.0
+Commit: unavailable (the supplied workspace is not a Git checkout)
+OS: Windows 11 Home 25H2, build 26200.8875
+CPU: 13th Gen Intel(R) Core(TM) i7-13620H, 16 logical processors
+Architecture: x86_64-pc-windows-msvc
+rustc: 1.97.0 (2d8144b78 2026-07-07), LLVM 22.1.6
+cargo: 1.97.0 (c980f4866 2026-06-30)
+Profile: Cargo bench, optimized release profile
+Command: cargo bench --locked --offline --features benchmarks --bench phase3
+Harness: 8 untimed invocations, adaptive batches targeting >=20 ms, 11 samples, black_box plus checksums
+
+workload                                             batch    median ns/op       min ns/op       max ns/op
+direct_bool/shallow                                1048576               4               4               6
+direct_bool/implication_heavy                       524288              43              42              64
+direct_bool/negation_heavy                         1048576              18              17              19
+direct_bool/mixed                                  1048576              14              13              14
+direct_bool/repeated_dag                           1048576              11              11              13
+direct_bool/larger_program                          262144              70              65              76
+boolean_table/full_10_vars_scalar                      512           71894           68941           75283
+boolean_valid/full_10_vars_scalar                      256           75564           73022           85576
+boolean_valid/early_row_0_scalar                    262144             146             140             157
+boolean_equiv/full_10_vars_scalar                      256          124151          121227          129485
+boolean_equiv/early_row_1_scalar                     65536             340             329             345
+finite_table/classical_10_vars                         512           54736           52702           56874
+finite_table/k3_6_vars                                2048           18109           17741           18558
+assignment_decode/base2_10_vars                       2048           19101           18343           20922
+assignment_decode/base3_7_vars                        1024           24578           23986           25320
+finite_eval/k3_checked_reused                      1048576              26              25              28
+finite_eval/k3_trusted_reused                      1048576              28              27              30
+scratch/boolean_allocating                          262144              78              76              86
+scratch/boolean_reused                              524288              53              52              59
+scratch/finite_k3_allocating                        524288              72              71              73
+scratch/finite_k3_reused                            524288              43              42              46
+
+This file is the immutable pre-optimization snapshot. AFTER measurements belong in a separate file.

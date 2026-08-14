@@ -1,0 +1,22 @@
+TinyLogic Phase 3 scale and variance note
+Captured: 2026-08-08 Europe/Rome
+Environment and methodology: same release harness as phase3-after-2026-08-08.txt
+
+Stable late-run scale samples after adding 15- and 20-variable workloads:
+workload                                      batch    median ns/op       min ns/op       max ns/op
+crossover/valid_full_15_scalar                    8         2988325         2951787         3133675
+crossover/valid_full_15_bitparallel             256          136265          133495          141519
+crossover/valid_full_20_scalar                    1       124858500       122265500       127453400
+crossover/valid_full_20_bitparallel               8         4828687         4714325         4926950
+
+Ratios from those same samples:
+- 15 variables: scalar / bit-parallel = 21.93x
+- 20 variables: scalar / bit-parallel = 25.86x
+
+Variance observation:
+The beginning of that expanded run was transiently 3-4x slower than an identical 10-variable crossover later in the same process. An immediate repeat remained under heavy external/thermal load and produced wider absolute ranges, including:
+- 15 variables: scalar 12,732,800 ns, bit-parallel 505,153 ns (25.21x)
+- 20 variables: scalar 396,586,500 ns, bit-parallel 12,130,800 ns (32.69x)
+
+Interpretation:
+Absolute timings from the loaded repeats are not used as the primary AFTER table. The direction and large full-scan benefit remained consistent, but the episode demonstrates why BENCHMARKS.md reports repeated distributions, preserves raw snapshots, and avoids portable absolute claims.

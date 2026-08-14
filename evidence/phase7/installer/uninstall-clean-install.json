@@ -1,0 +1,40 @@
+{
+  "applicationVersion": "0.1.1",
+  "target": "x86_64-pc-windows-msvc",
+  "uninstall": {
+    "exitCode": 0,
+    "installDirectoryRemoved": true,
+    "installedExecutableRemoved": true,
+    "startMenuShortcutRemoved": true,
+    "desktopShortcutAbsent": true,
+    "leftoverTinyLogicPids": [],
+    "userOwnedFiles": [
+      {
+        "name": "Ricerca Ł3 con spazi.tinylogic",
+        "sha256Before": "36C5673A6228B4A5951233B17875BF29633C1AA5937A7E8CFBFEC920970B6F70",
+        "sha256After": "36C5673A6228B4A5951233B17875BF29633C1AA5937A7E8CFBFEC920970B6F70"
+      },
+      {
+        "name": "Logica Ł3 utente.tinylogic-logic",
+        "sha256Before": "7678561E20509D921DC1706B60802239800EAACFCFE365895D701157B8DA6636",
+        "sha256After": "7678561E20509D921DC1706B60802239800EAACFCFE365895D701157B8DA6636"
+      }
+    ]
+  },
+  "cleanInstall": {
+    "installerExitCode": 0,
+    "installedVersion": "0.1.1",
+    "mainWindowReady": true,
+    "windowManagerCloseAccepted": true,
+    "exactPidExited": true,
+    "leftoverTinyLogicPids": []
+  },
+  "finalInstallerVerification": {
+    "installerSha256": "B1646FA7E8975354CCAD9CE8514B02650585A1791B7BD92EF9021E6D82D1C9D5",
+    "standaloneExecutableSha256": "0C88832DC90E080528CB528067160888DAFB539FA36080D302338C7B4FEE0C80",
+    "installedExecutableSha256": "0C88832DC90E080528CB528067160888DAFB539FA36080D302338C7B4FEE0C80",
+    "exactBinaryMatch": true,
+    "installerExitCode": 0,
+    "leftoverTinyLogicPids": []
+  }
+}

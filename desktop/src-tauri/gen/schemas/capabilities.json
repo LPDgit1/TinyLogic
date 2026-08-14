@@ -1,0 +1,1 @@
+{"main":{"identifier":"main","description":"Main laboratory window with local close-event interception","local":true,"windows":["main"],"permissions":["core:event:default"]}}

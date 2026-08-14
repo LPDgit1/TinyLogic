@@ -1,0 +1,85 @@
+{
+  "executable": "C:\\Users\\lucap\\AppData\\Local\\TinyLogic Laboratory\\tinylogic-desktop.exe",
+  "architecture": "x64",
+  "scenarios": [
+    {
+      "name": "clean-window-manager-close",
+      "pid": 30044,
+      "startedAt": "2026-08-09T19:24:07.736Z",
+      "expectedExit": true,
+      "exactPidTerminated": true,
+      "status": "passed",
+      "aliveBeforeCleanup": false,
+      "aliveAfterCleanup": false,
+      "finishedAt": "2026-08-09T19:24:09.088Z"
+    },
+    {
+      "name": "dirty-cancel",
+      "pid": 2160,
+      "startedAt": "2026-08-09T19:24:09.116Z",
+      "testedFormula": "(p ∧ q) → ¬r",
+      "observedFormula": "(p ∧ q) → ¬r",
+      "formulaUtf8Hex": "287020e288a720712920e2869220c2ac72",
+      "cancelledProcessAlive": true,
+      "cleanupExitVerified": true,
+      "status": "passed",
+      "aliveBeforeCleanup": false,
+      "aliveAfterCleanup": false,
+      "finishedAt": "2026-08-09T19:24:11.121Z"
+    },
+    {
+      "name": "dirty-discard",
+      "pid": 19996,
+      "startedAt": "2026-08-09T19:24:11.149Z",
+      "testedFormula": "(p ∧ q) → ¬r",
+      "observedFormula": "(p ∧ q) → ¬r",
+      "formulaUtf8Hex": "287020e288a720712920e2869220c2ac72",
+      "expectedExit": true,
+      "exactPidTerminated": true,
+      "status": "passed",
+      "aliveBeforeCleanup": false,
+      "aliveAfterCleanup": false,
+      "finishedAt": "2026-08-09T19:24:12.567Z"
+    },
+    {
+      "name": "repeated-close",
+      "pid": 26992,
+      "startedAt": "2026-08-09T19:24:12.596Z",
+      "dialogCount": 1,
+      "reentrantExit": false,
+      "exactPidTerminated": true,
+      "status": "passed",
+      "aliveBeforeCleanup": false,
+      "aliveAfterCleanup": false,
+      "finishedAt": "2026-08-09T19:24:14.333Z"
+    },
+    {
+      "name": "close-with-help-modal",
+      "pid": 13184,
+      "startedAt": "2026-08-09T19:24:14.362Z",
+      "accessibleDialogCount": 1,
+      "cancelKeptAlive": true,
+      "exactPidTerminated": true,
+      "status": "passed",
+      "aliveBeforeCleanup": false,
+      "aliveAfterCleanup": false,
+      "finishedAt": "2026-08-09T19:24:16.066Z"
+    },
+    {
+      "name": "close-with-synthesis-running",
+      "pid": 24008,
+      "startedAt": "2026-08-09T19:24:16.096Z",
+      "jobId": 1,
+      "startAccepted": true,
+      "statusAtStart": "running",
+      "statusBasis": "synthesis_start creates the job in Running state before spawning its worker",
+      "expectedExit": true,
+      "exactPidTerminated": true,
+      "status": "passed",
+      "aliveBeforeCleanup": false,
+      "aliveAfterCleanup": false,
+      "finishedAt": "2026-08-09T19:24:17.629Z"
+    }
+  ],
+  "passed": true
+}

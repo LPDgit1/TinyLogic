@@ -1,0 +1,35 @@
+[package]
+name = "tinylogic"
+version = "0.1.2"
+edition = "2021"
+rust-version = "1.74"
+description = "A small, local-first engine for finite truth-functional propositional logics"
+license = "MIT OR Apache-2.0"
+
+[lib]
+name = "tinylogic"
+path = "src/lib.rs"
+
+[[bin]]
+name = "tinylogic"
+path = "src/main.rs"
+
+[dependencies]
+
+[features]
+benchmarks = []
+
+[[bench]]
+name = "phase3"
+harness = false
+required-features = ["benchmarks"]
+
+[[bench]]
+name = "phase5_synthesis"
+harness = false
+required-features = ["benchmarks"]
+
+[[bench]]
+name = "phase6_fuzzy"
+harness = false
+required-features = ["benchmarks"]

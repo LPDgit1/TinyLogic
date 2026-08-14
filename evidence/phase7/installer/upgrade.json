@@ -1,0 +1,10 @@
+{
+  "scenario": "upgrade-over-phase6",
+  "beforeVersion": "0.1.0",
+  "installerExitCode": 0,
+  "afterVersion": "0.1.1",
+  "installedPath": "C:\\Users\\lucap\\AppData\\Local\\TinyLogic Laboratory\\tinylogic-desktop.exe",
+  "installerSha256": "B9995FB3FE4B4E8842984D7CBD91B0778324DCF9BA8457318F97CB47DB548B52",
+  "authenticodeStatus": "NotSigned",
+  "passed": true
+}

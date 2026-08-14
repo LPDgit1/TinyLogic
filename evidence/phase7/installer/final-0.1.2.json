@@ -1,0 +1,25 @@
+{
+  "applicationVersion": "0.1.2",
+  "target": "x86_64-pc-windows-msvc",
+  "installer": {
+    "path": "desktop/src-tauri/target/release/bundle/nsis/TinyLogic Laboratory_0.1.2_x64-setup.exe",
+    "bytes": 215065827,
+    "sha256": "EA4D1CB2B1E7147D979627FF2A216E10CA86D01FCE3112E5BE91A52405415FF6",
+    "signature": "NotSigned",
+    "exitCode": 0
+  },
+  "standaloneExecutable": {
+    "path": "desktop/src-tauri/target/release/tinylogic-desktop.exe",
+    "bytes": 11017728,
+    "sha256": "43F4A5782192242242C7A4203FE8DE01C0DAA8F3643027029B693C64EA538C54",
+    "signature": "NotSigned"
+  },
+  "installedExecutable": {
+    "path": "C:\\Users\\lucap\\AppData\\Local\\TinyLogic Laboratory\\tinylogic-desktop.exe",
+    "sha256": "71DAF5633A4DBB76436F9EEEC0765DECAB45516BFCDC141168D4658EEE9FDA86",
+    "productVersion": "0.1.2",
+    "exactPidExitedAfterUiSmoke": true,
+    "leftoverTinyLogicPids": []
+  },
+  "identityNote": "The standalone and NSIS-installed executable hashes are recorded separately. The Tauri bundler patches bundle metadata into the standalone output; no byte-equality claim is made across those two distribution forms."
+}

@@ -1,0 +1,74 @@
+TinyLogic Phase 3 benchmark snapshot: AFTER
+Captured: 2026-08-08 Europe/Rome
+Source state: final Phase 3 implementation before documentation-only edits
+TinyLogic version: 0.1.0
+Commit: unavailable (the supplied workspace is not a Git checkout)
+OS: Windows 11 Home 25H2, build 26200.8875
+CPU: 13th Gen Intel(R) Core(TM) i7-13620H, 16 logical processors
+Architecture: x86_64-pc-windows-msvc
+rustc: 1.97.0 (2d8144b78 2026-07-07), LLVM 22.1.6
+cargo: 1.97.0 (c980f4866 2026-06-30)
+Profile: Cargo bench, optimized release profile
+Command: cargo bench --locked --offline --features benchmarks --bench phase3
+Harness: 8 untimed invocations, adaptive batches targeting >=20 ms, 11 samples, black_box plus checksums
+
+workload                                             batch    median ns/op       min ns/op       max ns/op
+direct_bool/shallow                                1048576               4               4               4
+direct_bool/implication_heavy                       524288              48              47              49
+direct_bool/negation_heavy                         1048576              18              17              20
+direct_bool/mixed                                  1048576              18              18              19
+direct_bool/repeated_dag                           1048576              14              13              15
+direct_bool/larger_program                          524288              76              74              83
+direct_finite/classical_implication_heavy           524288              45              44              46
+direct_finite/k3_implication_heavy                  524288              45              44              46
+bitparallel/generate_words_10_vars                    8192            2927            2886            3322
+bitparallel/execute_word_10_vars                    524288              41              40              44
+boolean_blocks/full_10_vars_bitparallel               8192            3888            3803            4020
+boolean_table/full_10_vars_scalar                      512           76759           75352           79219
+boolean_valid/full_10_vars_scalar                      256           89421           86764           89903
+boolean_valid/full_10_vars_bitparallel                8192            4004            3824            4128
+boolean_valid/full_10_vars_auto                       8192            4373            4134            4756
+boolean_valid/early_row_0_scalar                    131072             156             150             167
+boolean_valid/early_row_0_bitparallel                65536             383             376             395
+boolean_valid/early_row_0_auto                      131072             152             146             162
+boolean_equiv/full_10_vars_scalar                      256          133732          130383          136931
+boolean_equiv/full_10_vars_bitparallel                8192            4330            4201            4525
+boolean_equiv/full_10_vars_auto                       8192            4699            4556            6130
+boolean_equiv/early_row_1_scalar                     65536             352             343             358
+boolean_equiv/early_row_1_bitparallel                65536             459             448             476
+boolean_equiv/early_row_1_auto                       65536             334             327             340
+crossover/valid_full_0_scalar                       524288              48              46              49
+crossover/valid_full_0_bitparallel                  524288              36              35              38
+crossover/valid_full_1_scalar                       262144             113             108             121
+crossover/valid_full_1_bitparallel                  524288              68              65              70
+crossover/valid_full_2_scalar                       262144             147             143             152
+crossover/valid_full_2_bitparallel                  262144              79              77              81
+crossover/valid_full_3_scalar                       131072             254             248             256
+crossover/valid_full_3_bitparallel                  262144              87              84              91
+crossover/valid_full_4_scalar                        65536             479             461             494
+crossover/valid_full_4_bitparallel                  262144             111             108             115
+crossover/valid_full_5_scalar                        32768            1059            1009            1166
+crossover/valid_full_5_bitparallel                  131072             166             157             172
+crossover/valid_full_6_scalar                        16384            2425            2344            2498
+crossover/valid_full_6_bitparallel                  131072             264             254             274
+crossover/valid_full_7_scalar                         4096            5442            5221            5686
+crossover/valid_full_7_bitparallel                   65536             480             467             492
+crossover/valid_full_8_scalar                         2048           14851           13888           18854
+crossover/valid_full_8_bitparallel                   32768             994             959            1026
+crossover/valid_full_10_scalar                         256           88595           84320           93434
+crossover/valid_full_10_bitparallel                   8192            3991            3848            4203
+finite_table/classical_10_vars                        1024           36342           35170           37606
+finite_table/k3_6_vars                                2048           15239           15017           17302
+finite_valid/k3_full_6_vars                           2048           17208           16568           17913
+assignment_decode/base2_10_vars                       2048           18960           18365           19214
+assignment_odometer/base2_10_vars                     2048            9506            9188           10017
+assignment_decode/base3_7_vars                        1024           24466           23654           26043
+assignment_odometer/base3_7_vars                      2048           14474           13709           16761
+finite_eval/k3_checked_reused                      1048576              26              25              27
+finite_eval/k3_trusted_reused                      1048576              26              25              27
+scratch/boolean_allocating                          262144              81              79              85
+scratch/boolean_reused                              524288              56              55              60
+scratch/finite_k3_allocating                        262144              72              69              76
+scratch/finite_k3_reused                            524288              44              43              60
+
+This file is the immutable final optimized snapshot. The BEFORE snapshot remains separate and unchanged.

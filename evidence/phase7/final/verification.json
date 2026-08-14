@@ -1,0 +1,53 @@
+{
+  "applicationVersion": "0.1.2",
+  "policy": "Reuse successful checks unless a changed boundary creates a realistic regression risk.",
+  "tests": {
+    "core": {
+      "tests": 221,
+      "status": "passed",
+      "rerunForPhase7": false,
+      "reason": "No parser, compiler, evaluator, query, synthesis, enumeration, or fuzzy semantic hot path changed."
+    },
+    "desktopRust": {
+      "tests": 50,
+      "status": "passed",
+      "rerunForFinalPackaging": false,
+      "reason": "The final 50-test run already included both new persistence interruption/failed-save tests; later changes affected release scripts and documentation only."
+    },
+    "frontend": {
+      "tests": 49,
+      "status": "passed",
+      "typecheckErrors": 0,
+      "typecheckWarnings": 0,
+      "productionBuild": "passed",
+      "rerunForFinalPackaging": true,
+      "reason": "The 49-test suite, Svelte diagnostics, and production build were rerun after the final menu, Unsaved badge, and focus-spacing correction."
+    },
+    "lifecycleReducer": {
+      "tests": 19,
+      "status": "passed",
+      "mandatoryScenarios": "A-O"
+    },
+    "installedPidLifecycle": {
+      "scenarios": 6,
+      "status": "passed",
+      "exactPidAssertions": true,
+      "leftoverTinyLogicPids": []
+    },
+    "responsiveAudit": {
+      "areas": 8,
+      "viewports": 6,
+      "status": "passed"
+    },
+    "nativePickerSuccessPath": {
+      "status": "passed_manual",
+      "releaseBlocking": false,
+      "reason": "The user completed installed Save As with spaces/non-ASCII, overwrite, Open restore, Save-As cancellation, and Open plus Discard plus picker cancellation. The final 0.1.2 UI boundary additionally opened and cancelled the real native Save As dialog automatically."
+    }
+  },
+  "benchmarks": {
+    "rerun": false,
+    "reason": "No Phase 3, Phase 5, or Phase 6 semantic performance boundary changed."
+  },
+  "releaseCandidateDecision": "READY FOR RELEASE-CANDIDATE STATUS"
+}

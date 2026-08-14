@@ -1,0 +1,40 @@
+{
+  "recordedOn": "2026-08-11",
+  "evidenceType": "user-reported manual installed-production acceptance",
+  "applicationVersion": "0.1.1",
+  "testedFormula": "(p ∧ q) → ¬r",
+  "observedFormula": "(p ∧ q) → ¬r",
+  "formulaUtf8Hex": "287020e288a720712920e2869220c2ac72",
+  "checks": [
+    {
+      "name": "save-as-spaces-non-ascii",
+      "status": "passed"
+    },
+    {
+      "name": "overwrite-existing",
+      "status": "passed"
+    },
+    {
+      "name": "open-and-restore",
+      "expectedFormula": "p → q",
+      "status": "passed"
+    },
+    {
+      "name": "cancel-save-as-preserves-dirty",
+      "status": "passed"
+    },
+    {
+      "name": "open-discard-picker-cancel-preserves-document-and-dirty",
+      "status": "passed"
+    },
+    {
+      "name": "malformed-open-through-native-picker",
+      "status": "not_tested"
+    },
+    {
+      "name": "future-schema-open-through-native-picker",
+      "status": "not_tested"
+    }
+  ],
+  "scopeNote": "The user directly operated the real Windows Common Item Dialog. Malformed and future-schema transactional safety remain covered at the backend/lifecycle boundaries but were not repeated manually through the picker."
+}

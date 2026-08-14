@@ -1,0 +1,85 @@
+{
+  "executable": "C:\\Users\\lucap\\Documents\\Codex\\2026-08-07\\files-mentioned-by-the-user-tinylogic\\desktop\\src-tauri\\target\\release\\tinylogic-desktop.exe",
+  "architecture": "x64",
+  "scenarios": [
+    {
+      "name": "clean-window-manager-close",
+      "pid": 496,
+      "startedAt": "2026-08-09T19:22:10.438Z",
+      "expectedExit": true,
+      "exactPidTerminated": true,
+      "status": "passed",
+      "aliveBeforeCleanup": false,
+      "aliveAfterCleanup": false,
+      "finishedAt": "2026-08-09T19:22:11.789Z"
+    },
+    {
+      "name": "dirty-cancel",
+      "pid": 27712,
+      "startedAt": "2026-08-09T19:22:11.818Z",
+      "testedFormula": "(p ∧ q) → ¬r",
+      "observedFormula": "(p ∧ q) → ¬r",
+      "formulaUtf8Hex": "287020e288a720712920e2869220c2ac72",
+      "cancelledProcessAlive": true,
+      "cleanupExitVerified": true,
+      "status": "passed",
+      "aliveBeforeCleanup": false,
+      "aliveAfterCleanup": false,
+      "finishedAt": "2026-08-09T19:22:13.760Z"
+    },
+    {
+      "name": "dirty-discard",
+      "pid": 19820,
+      "startedAt": "2026-08-09T19:22:13.789Z",
+      "testedFormula": "(p ∧ q) → ¬r",
+      "observedFormula": "(p ∧ q) → ¬r",
+      "formulaUtf8Hex": "287020e288a720712920e2869220c2ac72",
+      "expectedExit": true,
+      "exactPidTerminated": true,
+      "status": "passed",
+      "aliveBeforeCleanup": false,
+      "aliveAfterCleanup": false,
+      "finishedAt": "2026-08-09T19:22:15.185Z"
+    },
+    {
+      "name": "repeated-close",
+      "pid": 15868,
+      "startedAt": "2026-08-09T19:22:15.212Z",
+      "dialogCount": 1,
+      "reentrantExit": false,
+      "exactPidTerminated": true,
+      "status": "passed",
+      "aliveBeforeCleanup": false,
+      "aliveAfterCleanup": false,
+      "finishedAt": "2026-08-09T19:22:16.865Z"
+    },
+    {
+      "name": "close-with-help-modal",
+      "pid": 8028,
+      "startedAt": "2026-08-09T19:22:16.892Z",
+      "accessibleDialogCount": 1,
+      "cancelKeptAlive": true,
+      "exactPidTerminated": true,
+      "status": "passed",
+      "aliveBeforeCleanup": false,
+      "aliveAfterCleanup": false,
+      "finishedAt": "2026-08-09T19:22:18.631Z"
+    },
+    {
+      "name": "close-with-synthesis-running",
+      "pid": 4972,
+      "startedAt": "2026-08-09T19:22:18.660Z",
+      "jobId": 1,
+      "startAccepted": true,
+      "statusAtStart": "running",
+      "statusBasis": "synthesis_start creates the job in Running state before spawning its worker",
+      "expectedExit": true,
+      "exactPidTerminated": true,
+      "status": "passed",
+      "aliveBeforeCleanup": false,
+      "aliveAfterCleanup": false,
+      "finishedAt": "2026-08-09T19:22:20.187Z"
+    }
+  ],
+  "passed": true
+}

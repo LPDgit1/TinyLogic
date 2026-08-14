@@ -1,0 +1,23 @@
+[package]
+name = "tinylogic-desktop"
+version = "0.1.2"
+description = "Local desktop client for the TinyLogic finite-logic laboratory"
+edition = "2021"
+# The locked Tauri graph includes `time`/`serde_with` releases requiring 1.88.
+# This desktop-only MSRV is deliberately independent of the core crate's 1.74.
+rust-version = "1.88"
+license = "MIT OR Apache-2.0"
+
+[lib]
+name = "tinylogic_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "=2.6.3", features = [] }
+
+[dependencies]
+serde = { version = "=1.0.228", features = ["derive"] }
+serde_json = "=1.0.150"
+tauri = { version = "=2.11.5", features = [] }
+tauri-plugin-dialog = "=2.7.1"
+tinylogic = { path = "../.." }

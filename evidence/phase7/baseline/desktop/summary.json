@@ -1,0 +1,18 @@
+[
+    {
+        "gate":  "01-cargo-fmt-check",
+        "exitCode":  0
+    },
+    {
+        "gate":  "02-cargo-check",
+        "exitCode":  0
+    },
+    {
+        "gate":  "03-cargo-test",
+        "exitCode":  0
+    },
+    {
+        "gate":  "04-cargo-clippy",
+        "exitCode":  0
+    }
+]

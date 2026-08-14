@@ -1,0 +1,576 @@
+{
+  "status": "captured",
+  "passed": true,
+  "captures": [
+    {
+      "path": "C:\\Users\\lucap\\Documents\\Codex\\2026-08-07\\files-mentioned-by-the-user-tinylogic\\work\\evidence\\phase7\\visual-0.1.2\\installed-0.1.2-760x600.png",
+      "requested": {
+        "width": 760,
+        "height": 600
+      },
+      "layout": {
+        "width": 760,
+        "height": 600,
+        "scrollWidth": 745,
+        "scrollHeight": 1510
+      },
+      "areas": [
+        {
+          "area": "workbench",
+          "innerWidth": 760,
+          "scrollWidth": 745,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 30,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "table",
+          "innerWidth": 760,
+          "scrollWidth": 745,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 22,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "structure",
+          "innerWidth": 760,
+          "scrollWidth": 745,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 16,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "compare",
+          "innerWidth": 760,
+          "scrollWidth": 745,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 24,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "logic",
+          "innerWidth": 760,
+          "scrollWidth": 745,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 16,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "editor",
+          "innerWidth": 760,
+          "scrollWidth": 745,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 37,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "synthesis",
+          "innerWidth": 760,
+          "scrollWidth": 745,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 37,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "fuzzy",
+          "innerWidth": 760,
+          "scrollWidth": 745,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 28,
+          "unnamedVisibleControls": 0
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\lucap\\Documents\\Codex\\2026-08-07\\files-mentioned-by-the-user-tinylogic\\work\\evidence\\phase7\\visual-0.1.2\\installed-0.1.2-900x768.png",
+      "requested": {
+        "width": 900,
+        "height": 768
+      },
+      "layout": {
+        "width": 900,
+        "height": 768,
+        "scrollWidth": 885,
+        "scrollHeight": 1135
+      },
+      "areas": [
+        {
+          "area": "workbench",
+          "innerWidth": 900,
+          "scrollWidth": 885,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 30,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "table",
+          "innerWidth": 900,
+          "scrollWidth": 885,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 22,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "structure",
+          "innerWidth": 900,
+          "scrollWidth": 885,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 16,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "compare",
+          "innerWidth": 900,
+          "scrollWidth": 885,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 24,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "logic",
+          "innerWidth": 900,
+          "scrollWidth": 885,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 16,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "editor",
+          "innerWidth": 900,
+          "scrollWidth": 885,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 37,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "synthesis",
+          "innerWidth": 900,
+          "scrollWidth": 885,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 37,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "fuzzy",
+          "innerWidth": 900,
+          "scrollWidth": 885,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 28,
+          "unnamedVisibleControls": 0
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\lucap\\Documents\\Codex\\2026-08-07\\files-mentioned-by-the-user-tinylogic\\work\\evidence\\phase7\\visual-0.1.2\\installed-0.1.2-1024x768.png",
+      "requested": {
+        "width": 1024,
+        "height": 768
+      },
+      "layout": {
+        "width": 1024,
+        "height": 768,
+        "scrollWidth": 1009,
+        "scrollHeight": 1090
+      },
+      "areas": [
+        {
+          "area": "workbench",
+          "innerWidth": 1024,
+          "scrollWidth": 1009,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 30,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "table",
+          "innerWidth": 1024,
+          "scrollWidth": 1009,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 22,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "structure",
+          "innerWidth": 1024,
+          "scrollWidth": 1009,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 16,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "compare",
+          "innerWidth": 1024,
+          "scrollWidth": 1009,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 24,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "logic",
+          "innerWidth": 1024,
+          "scrollWidth": 1009,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 16,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "editor",
+          "innerWidth": 1024,
+          "scrollWidth": 1009,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 37,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "synthesis",
+          "innerWidth": 1024,
+          "scrollWidth": 1009,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 37,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "fuzzy",
+          "innerWidth": 1024,
+          "scrollWidth": 1009,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 28,
+          "unnamedVisibleControls": 0
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\lucap\\Documents\\Codex\\2026-08-07\\files-mentioned-by-the-user-tinylogic\\work\\evidence\\phase7\\visual-0.1.2\\installed-0.1.2-1366x768.png",
+      "requested": {
+        "width": 1366,
+        "height": 768
+      },
+      "layout": {
+        "width": 1366,
+        "height": 768,
+        "scrollWidth": 1351,
+        "scrollHeight": 1070
+      },
+      "areas": [
+        {
+          "area": "workbench",
+          "innerWidth": 1366,
+          "scrollWidth": 1351,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 37,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "table",
+          "innerWidth": 1366,
+          "scrollWidth": 1351,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 29,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "structure",
+          "innerWidth": 1366,
+          "scrollWidth": 1351,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 23,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "compare",
+          "innerWidth": 1366,
+          "scrollWidth": 1351,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 31,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "logic",
+          "innerWidth": 1366,
+          "scrollWidth": 1351,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 23,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "editor",
+          "innerWidth": 1366,
+          "scrollWidth": 1351,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 44,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "synthesis",
+          "innerWidth": 1366,
+          "scrollWidth": 1351,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 44,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "fuzzy",
+          "innerWidth": 1366,
+          "scrollWidth": 1351,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 35,
+          "unnamedVisibleControls": 0
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\lucap\\Documents\\Codex\\2026-08-07\\files-mentioned-by-the-user-tinylogic\\work\\evidence\\phase7\\visual-0.1.2\\installed-0.1.2-1728x1000.png",
+      "requested": {
+        "width": 1728,
+        "height": 1000
+      },
+      "layout": {
+        "width": 1728,
+        "height": 1000,
+        "scrollWidth": 1713,
+        "scrollHeight": 1028
+      },
+      "areas": [
+        {
+          "area": "workbench",
+          "innerWidth": 1728,
+          "scrollWidth": 1713,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 37,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "table",
+          "innerWidth": 1728,
+          "scrollWidth": 1728,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 29,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "structure",
+          "innerWidth": 1728,
+          "scrollWidth": 1728,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 23,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "compare",
+          "innerWidth": 1728,
+          "scrollWidth": 1728,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 31,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "logic",
+          "innerWidth": 1728,
+          "scrollWidth": 1728,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 23,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "editor",
+          "innerWidth": 1728,
+          "scrollWidth": 1713,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 44,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "synthesis",
+          "innerWidth": 1728,
+          "scrollWidth": 1728,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 44,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "fuzzy",
+          "innerWidth": 1728,
+          "scrollWidth": 1713,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 35,
+          "unnamedVisibleControls": 0
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\lucap\\Documents\\Codex\\2026-08-07\\files-mentioned-by-the-user-tinylogic\\work\\evidence\\phase7\\visual-0.1.2\\installed-0.1.2-1920x1080.png",
+      "requested": {
+        "width": 1920,
+        "height": 1080
+      },
+      "layout": {
+        "width": 1920,
+        "height": 1080,
+        "scrollWidth": 1920,
+        "scrollHeight": 1080
+      },
+      "areas": [
+        {
+          "area": "workbench",
+          "innerWidth": 1920,
+          "scrollWidth": 1920,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 37,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "table",
+          "innerWidth": 1920,
+          "scrollWidth": 1920,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 29,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "structure",
+          "innerWidth": 1920,
+          "scrollWidth": 1920,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 23,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "compare",
+          "innerWidth": 1920,
+          "scrollWidth": 1920,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 31,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "logic",
+          "innerWidth": 1920,
+          "scrollWidth": 1920,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 23,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "editor",
+          "innerWidth": 1920,
+          "scrollWidth": 1905,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 44,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "synthesis",
+          "innerWidth": 1920,
+          "scrollWidth": 1920,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 44,
+          "unnamedVisibleControls": 0
+        },
+        {
+          "area": "fuzzy",
+          "innerWidth": 1920,
+          "scrollWidth": 1905,
+          "bodyHorizontalOverflow": false,
+          "mainCount": 1,
+          "modalCount": 0,
+          "visibleControls": 35,
+          "unnamedVisibleControls": 0
+        }
+      ]
+    }
+  ]
+}

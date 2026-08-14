@@ -1,0 +1,8 @@
+{
+  "identifier": "main",
+  "description": "Main laboratory window with local close-event interception",
+  "windows": ["main"],
+  "permissions": [
+    "core:event:default"
+  ]
+}

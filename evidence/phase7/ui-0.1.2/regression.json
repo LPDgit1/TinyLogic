@@ -1,0 +1,25 @@
+{
+  "applicationVersion": "0.1.2",
+  "executable": "C:\\Users\\lucap\\AppData\\Local\\TinyLogic Laboratory\\tinylogic-desktop.exe",
+  "installedExecutableSha256": "71DAF5633A4DBB76436F9EEEC0765DECAB45516BFCDC141168D4658EEE9FDA86",
+  "checks": {
+    "moreMenuOpened": true,
+    "outsidePointerClosedMenu": true,
+    "escapeClosedMenu": true,
+    "escapeRestoredSummaryFocus": true,
+    "saveAsSelectionClosedMenu": true,
+    "nativeSaveAsCancelInvoked": true,
+    "menuClosedAfterNativeCancel": true,
+    "dirtyPreservedAfterNativeCancel": true,
+    "unsavedBadgeVisible": true,
+    "unsavedBadgeText": "Unsaved",
+    "labelControlGapPx": 6.4000091552734375,
+    "focusedControlOutlineWidthPx": 2.4,
+    "allEightAreasSixViewports": true,
+    "bodyHorizontalOverflow": false,
+    "unnamedVisibleControls": 0,
+    "exactPidExitedAfterDiscard": true,
+    "leftoverTinyLogicPids": []
+  },
+  "sourceBoundary": "Only FileActions menu/presentation CSS, release version, documentation, and release scripts changed after the user's installed 0.1.1 native Save/Open success run. Picker commands, Rust persistence, lifecycle reducer, and filesystem code were unchanged."
+}

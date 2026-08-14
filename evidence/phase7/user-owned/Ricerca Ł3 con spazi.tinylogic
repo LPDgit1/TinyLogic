@@ -1,0 +1,444 @@
+{
+  "format": "tinylogic-workspace",
+  "schemaVersion": 1,
+  "appVersion": "0.1.0",
+  "workspace": {
+    "authoring": {
+      "primaryFormula": "(p → q) ∧ ¬q",
+      "comparisonFormula": "p ∧ q",
+      "selectedSemantics": "custom",
+      "assignments": [
+        {
+          "variable": "p",
+          "value": 1
+        },
+        {
+          "variable": "q",
+          "value": 0
+        }
+      ],
+      "orientation": {
+        "majorSection": "explore",
+        "workbenchTool": "evaluation",
+        "matrixOperator": "and",
+        "advancedMode": true
+      },
+      "synthesis": {
+        "request": {
+          "operator": "and",
+          "commutative": true,
+          "associative": true,
+          "idempotent": false,
+          "involutive": false,
+          "twoSidedIdentity": null,
+          "twoSidedAbsorber": null,
+          "requiredFixedPoints": [],
+          "forbiddenFixedPoints": [],
+          "andDistributesOverOr": false,
+          "orDistributesOverAnd": false,
+          "absorption": false,
+          "deMorganAnd": false,
+          "deMorganOr": false,
+          "excludedMiddle": false,
+          "nonContradiction": false,
+          "modusPonens": false,
+          "contraposition": false,
+          "explosion": false,
+          "maxSearchNodes": 100000,
+          "maxSemanticRows": 2000000,
+          "maxStoredCandidates": 64,
+          "maxNaivePossibilities": 10000000
+        },
+        "selectedBase": null
+      },
+      "pinnedCandidates": [],
+      "fuzzy": {
+        "familyId": "zadeh-kd",
+        "assignments": [
+          {
+            "variable": "p",
+            "value": 0.25
+          },
+          {
+            "variable": "q",
+            "value": 0.8
+          }
+        ],
+        "sample": {
+          "varyingVariables": [
+            "p"
+          ],
+          "fixedAssignments": [
+            {
+              "variable": "q",
+              "value": 0.8
+            }
+          ],
+          "resolutionX": 11,
+          "resolutionY": null
+        }
+      }
+    },
+    "draft": {
+      "id": "classical",
+      "name": "Classical propositional logic",
+      "values": [
+        {
+          "key": 0,
+          "name": "F",
+          "designated": false
+        },
+        {
+          "key": 1,
+          "name": "T",
+          "designated": true
+        }
+      ],
+      "nextValueKey": 2,
+      "falseValue": 0,
+      "trueValue": 1,
+      "matrices": {
+        "not": [
+          {
+            "row": 0,
+            "output": 1
+          },
+          {
+            "row": 1,
+            "output": 0
+          }
+        ],
+        "and": [
+          {
+            "row": 0,
+            "column": 0,
+            "output": 0
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "output": 0
+          },
+          {
+            "row": 1,
+            "column": 0,
+            "output": 0
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "output": 1
+          }
+        ],
+        "or": [
+          {
+            "row": 0,
+            "column": 0,
+            "output": 0
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "output": 1
+          },
+          {
+            "row": 1,
+            "column": 0,
+            "output": 1
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "output": 1
+          }
+        ],
+        "implies": [
+          {
+            "row": 0,
+            "column": 0,
+            "output": 1
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "output": 1
+          },
+          {
+            "row": 1,
+            "column": 0,
+            "output": 0
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "output": 1
+          }
+        ],
+        "iff": [
+          {
+            "row": 0,
+            "column": 0,
+            "output": 1
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "output": 0
+          },
+          {
+            "row": 1,
+            "column": 0,
+            "output": 0
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "output": 1
+          }
+        ]
+      }
+    },
+    "draftRevision": 3,
+    "activeCustom": {
+      "revision": 2,
+      "editor": {
+        "id": "classical",
+        "name": "Classical propositional logic",
+        "values": [
+          {
+            "key": 0,
+            "name": "F",
+            "designated": false
+          },
+          {
+            "key": 1,
+            "name": "T",
+            "designated": true
+          }
+        ],
+        "nextValueKey": 2,
+        "falseValue": 0,
+        "trueValue": 1,
+        "matrices": {
+          "not": [
+            {
+              "row": 0,
+              "output": 1
+            },
+            {
+              "row": 1,
+              "output": 0
+            }
+          ],
+          "and": [
+            {
+              "row": 0,
+              "column": 0,
+              "output": 1
+            },
+            {
+              "row": 0,
+              "column": 1,
+              "output": 0
+            },
+            {
+              "row": 1,
+              "column": 0,
+              "output": 0
+            },
+            {
+              "row": 1,
+              "column": 1,
+              "output": 1
+            }
+          ],
+          "or": [
+            {
+              "row": 0,
+              "column": 0,
+              "output": 0
+            },
+            {
+              "row": 0,
+              "column": 1,
+              "output": 1
+            },
+            {
+              "row": 1,
+              "column": 0,
+              "output": 1
+            },
+            {
+              "row": 1,
+              "column": 1,
+              "output": 1
+            }
+          ],
+          "implies": [
+            {
+              "row": 0,
+              "column": 0,
+              "output": 1
+            },
+            {
+              "row": 0,
+              "column": 1,
+              "output": 1
+            },
+            {
+              "row": 1,
+              "column": 0,
+              "output": 0
+            },
+            {
+              "row": 1,
+              "column": 1,
+              "output": 1
+            }
+          ],
+          "iff": [
+            {
+              "row": 0,
+              "column": 0,
+              "output": 1
+            },
+            {
+              "row": 0,
+              "column": 1,
+              "output": 0
+            },
+            {
+              "row": 1,
+              "column": 0,
+              "output": 0
+            },
+            {
+              "row": 1,
+              "column": 1,
+              "output": 1
+            }
+          ]
+        }
+      }
+    },
+    "draftBase": {
+      "id": "classical",
+      "name": "Classical propositional logic",
+      "values": [
+        {
+          "key": 0,
+          "name": "F",
+          "designated": false
+        },
+        {
+          "key": 1,
+          "name": "T",
+          "designated": true
+        }
+      ],
+      "nextValueKey": 2,
+      "falseValue": 0,
+      "trueValue": 1,
+      "matrices": {
+        "not": [
+          {
+            "row": 0,
+            "output": 1
+          },
+          {
+            "row": 1,
+            "output": 0
+          }
+        ],
+        "and": [
+          {
+            "row": 0,
+            "column": 0,
+            "output": 0
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "output": 0
+          },
+          {
+            "row": 1,
+            "column": 0,
+            "output": 0
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "output": 1
+          }
+        ],
+        "or": [
+          {
+            "row": 0,
+            "column": 0,
+            "output": 0
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "output": 1
+          },
+          {
+            "row": 1,
+            "column": 0,
+            "output": 1
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "output": 1
+          }
+        ],
+        "implies": [
+          {
+            "row": 0,
+            "column": 0,
+            "output": 1
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "output": 1
+          },
+          {
+            "row": 1,
+            "column": 0,
+            "output": 0
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "output": 1
+          }
+        ],
+        "iff": [
+          {
+            "row": 0,
+            "column": 0,
+            "output": 1
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "output": 0
+          },
+          {
+            "row": 1,
+            "column": 0,
+            "output": 0
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "output": 1
+          }
+        ]
+      }
+    }
+  }
+}

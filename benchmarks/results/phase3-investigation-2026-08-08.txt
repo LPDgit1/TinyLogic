@@ -1,0 +1,29 @@
+TinyLogic Phase 3 investigation snapshot
+Captured: 2026-08-08 Europe/Rome
+Environment and methodology: same as phase3-before-2026-08-08.txt
+Purpose: record evidence used before optimizing variable-word generation and before introducing a production sequential assignment mechanism
+
+Initial safe bit-parallel component measurements (release medians):
+bitparallel/generate_words_10_vars             5,354 ns/op
+bitparallel/execute_word_10_vars                   32 ns/op
+boolean_blocks/full_10_vars_bitparallel         6,548 ns/op
+boolean_valid/full_10_vars_scalar              84,752 ns/op
+boolean_valid/full_10_vars_bitparallel          6,771 ns/op
+boolean_valid/early_row_0_scalar                  147 ns/op
+boolean_valid/early_row_0_bitparallel             469 ns/op
+boolean_equiv/full_10_vars_scalar             118,082 ns/op
+boolean_equiv/full_10_vars_bitparallel          6,961 ns/op
+boolean_equiv/early_row_1_scalar                  307 ns/op
+boolean_equiv/early_row_1_bitparallel             563 ns/op
+
+Benchmark-only sequential assignment pilot (release medians):
+assignment_decode/base2_10_vars                18,918 ns/op
+assignment_odometer/base2_10_vars               9,556 ns/op
+assignment_decode/base3_7_vars                 24,333 ns/op
+assignment_odometer/base3_7_vars               14,377 ns/op
+
+Interpretation at this checkpoint:
+- Full validity and equivalence strongly favor blocks on this workload.
+- Early witnesses favor scalar execution, so Auto needs an early scalar prefix or must remain conservative.
+- Simple variable-word generation is most of the measured block pipeline and warrants a localized pattern-generation optimization.
+- Sequential increment is materially faster for both measured bases. A separate production odometer is justified, provided direct row decoding remains available for random page starts.

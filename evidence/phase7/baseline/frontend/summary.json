@@ -1,0 +1,14 @@
+[
+    {
+        "gate":  "01-pnpm-check",
+        "exitCode":  0
+    },
+    {
+        "gate":  "02-pnpm-test",
+        "exitCode":  0
+    },
+    {
+        "gate":  "03-pnpm-build",
+        "exitCode":  0
+    }
+]

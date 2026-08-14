@@ -1,0 +1,124 @@
+{
+  "format": "tinylogic-logic",
+  "schemaVersion": 1,
+  "appVersion": "0.1.0",
+  "logic": {
+    "id": "classical",
+    "name": "Classical propositional logic",
+    "values": [
+      {
+        "key": 0,
+        "name": "F",
+        "designated": false
+      },
+      {
+        "key": 1,
+        "name": "T",
+        "designated": true
+      }
+    ],
+    "nextValueKey": 2,
+    "falseValue": 0,
+    "trueValue": 1,
+    "matrices": {
+      "not": [
+        {
+          "row": 0,
+          "output": 1
+        },
+        {
+          "row": 1,
+          "output": 0
+        }
+      ],
+      "and": [
+        {
+          "row": 0,
+          "column": 0,
+          "output": 0
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "output": 0
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "output": 0
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "output": 1
+        }
+      ],
+      "or": [
+        {
+          "row": 0,
+          "column": 0,
+          "output": 0
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "output": 1
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "output": 1
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "output": 1
+        }
+      ],
+      "implies": [
+        {
+          "row": 0,
+          "column": 0,
+          "output": 1
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "output": 1
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "output": 0
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "output": 1
+        }
+      ],
+      "iff": [
+        {
+          "row": 0,
+          "column": 0,
+          "output": 1
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "output": 0
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "output": 0
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "output": 1
+        }
+      ]
+    }
+  }
+}

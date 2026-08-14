@@ -1,0 +1,12 @@
+{
+  "executable": "C:\\Users\\lucap\\AppData\\Local\\TinyLogic Laboratory\\tinylogic-desktop.exe",
+  "pid": 31580,
+  "testedFormula": "(p ∧ q) → ¬r",
+  "observedFormula": "(p ∧ q) → ¬r",
+  "formulaUtf8Hex": "287020e288a720712920e2869220c2ac72",
+  "checkpoints": [],
+  "error": "Timed out waiting for file operation completion",
+  "aliveBeforeCleanup": true,
+  "aliveAfterCleanup": false,
+  "passed": false
+}
